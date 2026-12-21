@@ -1,0 +1,15 @@
+# Data folders – data does not belong in Git
+data/
+
+# Raster and point cloud files
+*.tif
+*.tiff
+*.las
+*.laz
+*.nc
+*.hdr
+*.img
+
+# Python clutter
+__pycache__/
+.ipynb_checkpoints/
