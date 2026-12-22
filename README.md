@@ -6,3 +6,5 @@ My path from remote sensing researcher to geospatial software developer.
 ## Log
 - Day 1 (21 Dec 2026): Installed Git, VS Code and Miniforge; created the geodev environment; made my first commit.
 - Day 2 (21 Dec 2026): Learned git status, log, diff and .gitignore.
+- Day 3 (21 Dec 2026): Learned branches; wrote my first pyproj script (WGS84 to UTM).
+- Day 4 (22 Dec 2026): Opened and merged my first pull request.
