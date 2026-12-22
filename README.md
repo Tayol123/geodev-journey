@@ -8,3 +8,4 @@ My path from remote sensing researcher to geospatial software developer.
 - Day 2 (21 Dec 2026): Learned git status, log, diff and .gitignore.
 - Day 3 (21 Dec 2026): Learned branches; wrote my first pyproj script (WGS84 to UTM).
 - Day 4 (22 Dec 2026): Opened and merged my first pull request.
+- Day 5 (22 Dec 2026): Exported Sentinel-2 for my district from GEE; used gdalinfo, gdallocationinfo and gdalwarp to reproject to UTM 30N and convert Float64 to UInt16 (444 MB → 170 MB).
