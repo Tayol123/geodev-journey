@@ -1,5 +1,5 @@
 # geodev-journey
-![Tests](https://github.com/Tayol123/geodev-journey/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/rknagbija/geodev-journey/actions/workflows/tests.yml/badge.svg)
 My path from remote sensing researcher to geospatial software developer.
 1 hour a day, starting 21 December 2026.
 
