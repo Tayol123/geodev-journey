@@ -8,7 +8,7 @@ from shapely.geometry import box
 
 # ---- Settings ----
 BOUNDARY = "data/Nanumbasouth/Nanumba_South_boundary_GEE.geojson"
-NDVI = "data/nanumba_ndvi.tif"
+NDVI =   "data/nanumba_ndvi_full.tif"
 OUTPUT = "data/nanumba_ndvi_grid.gpkg"
 MAP = "data/nanumba_ndvi_grid.png"
 CELL_SIZE = 5000        # metres (5 km)

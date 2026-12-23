@@ -13,6 +13,9 @@ My path from remote sensing researcher to geospatial software developer.
 - Day 7 (22 Dec 2026): Refactored the NDVI script into functions with a command-line interface (argparse); wrote my first pytest tests.
 - Day 8 (23 Dec 2026): Set up GitHub Actions CI to run my tests automatically on every push and pull request.
 - Day 9 (23 Dec 2026): Used geopandas and rasterstats for zonal statistics: mean NDVI per 5 km grid cell (103 cells). Note: the NDVI raster covers ~94% of the district; 7 eastern cells are flagged for insufficient data.
+- Day 10 (23 Dec 2026): Searched Earth Search (STAC) for Sentinel-2 L2A scenes over my district with pystac-client: 66 scenes (<5% cloud, Jan–Mar 2026) across 6 tiles in UTM zones 30 and 31. part 2 of day 1o is loading the pixels from the cloud
+- Day 10 (23 Dec 2026): Searched STAC (Earth Search) and built a cloud-free Sentinel-2 composite for the full district with odc-stac and dask, straight from the cloud. Found and fixed three silent bugs (negative reflectance, wrong offset, NoData) by checking results against GEE and the district area. Full-district NDVI: mean 0.311 over 1,793 km²; all 103 grid cells now covered.
+
 
 
 
