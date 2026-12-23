@@ -4,3 +4,7 @@ pytest
 geopandas
 rasterstats
 matplotlib
+pystac-client
+odc-stac
+dask
+rioxarray

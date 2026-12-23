@@ -18,7 +18,7 @@ def calculate_ndvi(red, nir, nodata=None):
     red = red.astype("float32")
     nir = nir.astype("float32")
 
-    valid = (nir + red) > 0
+    valid = (red > 0) & (nir > 0)
     if nodata is not None:
         valid &= (red != nodata) & (nir != nodata)
 

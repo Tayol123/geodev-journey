@@ -28,4 +28,13 @@ def test_nodata_becomes_nan():
     ndvi = calculate_ndvi(red, nir, nodata=0)
     assert np.isnan(ndvi[0, 0])
     assert np.isclose(ndvi[0, 1], 0.5)
+
+
+def test_negative_reflectance_is_masked():
+    """Negative reflectance (e.g. dark water after offset correction) must become NaN."""
+    red = np.array([[-10.0, 1000.0]], dtype="float32")
+    nir = np.array([[12.0, 3000.0]], dtype="float32")
+    ndvi = calculate_ndvi(red, nir)
+    assert np.isnan(ndvi[0, 0])
+    assert np.isclose(ndvi[0, 1], 0.5)
     
