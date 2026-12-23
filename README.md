@@ -12,5 +12,7 @@ My path from remote sensing researcher to geospatial software developer.
 - Day 6 (22 Dec 2026): Wrote my first rasterio script: NDVI for my home district (mean 0.30, ~1,688 km²).
 - Day 7 (22 Dec 2026): Refactored the NDVI script into functions with a command-line interface (argparse); wrote my first pytest tests.
 - Day 8 (23 Dec 2026): Set up GitHub Actions CI to run my tests automatically on every push and pull request.
+- Day 9 (23 Dec 2026): Used geopandas and rasterstats for zonal statistics: mean NDVI per 5 km grid cell (103 cells). Note: the NDVI raster covers ~94% of the district; 7 eastern cells are flagged for insufficient data.
+
 
 
