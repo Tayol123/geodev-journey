@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geodev"
+version = "0.1.0"
+description = "Geospatial tools from my geodev-journey: NDVI, zonal statistics and STAC workflows"
+authors = [{ name = "Raymond Kwame Nagbija" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "rasterio"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+geodev-ndvi = "geodev.ndvi:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

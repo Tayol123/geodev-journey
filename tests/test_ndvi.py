@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from scripts.compute_ndvi import calculate_ndvi
+from geodev.ndvi import calculate_ndvi
 
 
 def test_known_value():
