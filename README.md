@@ -30,6 +30,8 @@ geodev-ndvi input.tif output.tif --red 3 --nir 7
 - Day 10 (23 Dec 2026): Searched STAC (Earth Search) and built a cloud-free Sentinel-2 composite for the full district with odc-stac and dask, straight from the cloud. Found and fixed three silent bugs (negative reflectance, wrong offset, NoData) by checking results against GEE and the district area. Full-district NDVI: mean 0.311 over 1,793 km²; all 103 grid cells now covered.
 - Day 11 (24 Dec 2026): Turned the NDVI code into an installable Python package (`geodev`) with pyproject.toml, an editable install and a `geodev-ndvi` command-line tool.
 - Day 12 (25 Dec 2026): Added environment.yml for one-command setup; turned zonal statistics into a general `geodev-zonal` tool (any boundary, raster CRS, pixel size and cell size) with tests on an artificial raster. Package version 0.2.0.
+- Day 13 (25 Dec 2026): Explored the full-district NDVI in a Jupyter notebook: statistics, histogram, data-driven colour stretch, area per vegetation class and the zonal grid; interpreted patterns with local knowledge (seasonal farmland, towns along the main road, sacred groves).
+
 
 
 
