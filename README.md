@@ -31,6 +31,8 @@ geodev-ndvi input.tif output.tif --red 3 --nir 7
 - Day 11 (24 Dec 2026): Turned the NDVI code into an installable Python package (`geodev`) with pyproject.toml, an editable install and a `geodev-ndvi` command-line tool.
 - Day 12 (25 Dec 2026): Added environment.yml for one-command setup; turned zonal statistics into a general `geodev-zonal` tool (any boundary, raster CRS, pixel size and cell size) with tests on an artificial raster. Package version 0.2.0.
 - Day 13 (25 Dec 2026): Explored the full-district NDVI in a Jupyter notebook: statistics, histogram, data-driven colour stretch, area per vegetation class and the zonal grid; interpreted patterns with local knowledge (seasonal farmland, towns along the main road, sacred groves).
+- Day 14 (26 Dec 2026): Review quiz (5/6). Added NDWI via a shared `normalized_difference` function (DRY), a general `geodev-index` command, and NDWI tests; `geodev-ndvi` kept for backward compatibility. Package version 0.3.0.
+
 
 
 

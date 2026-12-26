@@ -9,23 +9,7 @@ import argparse
 import numpy as np
 import rasterio
 
-
-def calculate_ndvi(red, nir, nodata=None):
-    """Return NDVI as a float32 array.
-
-    Pixels that are NoData, or where red + nir is 0, are set to NaN.
-    """
-    red = red.astype("float32")
-    nir = nir.astype("float32")
-
-    valid = (red > 0) & (nir > 0)
-    if nodata is not None:
-        valid &= (red != nodata) & (nir != nodata)
-
-    ndvi = np.full(red.shape, np.nan, dtype="float32")
-    ndvi[valid] = (nir[valid] - red[valid]) / (nir[valid] + red[valid])
-    return ndvi
-
+from geodev.indices import calculate_ndvi
 
 def ndvi_from_file(input_path, output_path, red_band, nir_band):
     """Read a GeoTIFF, compute NDVI and save it as a new GeoTIFF."""

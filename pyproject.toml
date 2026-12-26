@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "geodev"
-version = "0.2.0"
+version = "0.3.0"
 description = "Geospatial tools from my geodev-journey: NDVI, zonal statistics and STAC workflows"
 authors = [{ name = "Raymond Kwame Nagbija" }]
 requires-python = ">=3.10"
@@ -16,6 +16,7 @@ dev = ["pytest"]
 [project.scripts]
 geodev-ndvi = "geodev.ndvi:main"
 geodev-zonal = "geodev.zonal:main"
+geodev-index = "geodev.indices:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
